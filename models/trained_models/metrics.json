@@ -1,0 +1,394 @@
+{
+    "Thiruvananthapuram": {
+        "XGBoost": {
+            "MAE": 54.04,
+            "RMSE": 67.97,
+            "R2": 0.7918,
+            "MAPE": 6.06,
+            "Train_R2": 0.8322,
+            "Overfit_Gap": 0.0405
+        },
+        "LightGBM": {
+            "MAE": 54.03,
+            "RMSE": 67.97,
+            "R2": 0.7918,
+            "MAPE": 6.06,
+            "Train_R2": 0.8302,
+            "Overfit_Gap": 0.0384
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.7875,
+            "Gap": 0.0556,
+            "Std": 0.0074
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.7869,
+            "Gap": 0.0538,
+            "Std": 0.008
+        }
+    },
+    "Kollam": {
+        "XGBoost": {
+            "MAE": 26.31,
+            "RMSE": 33.16,
+            "R2": 0.8505,
+            "MAPE": 4.91,
+            "Train_R2": 0.8791,
+            "Overfit_Gap": 0.0286
+        },
+        "LightGBM": {
+            "MAE": 26.29,
+            "RMSE": 33.15,
+            "R2": 0.8505,
+            "MAPE": 4.91,
+            "Train_R2": 0.8778,
+            "Overfit_Gap": 0.0273
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8431,
+            "Gap": 0.044,
+            "Std": 0.0001
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8425,
+            "Gap": 0.0432,
+            "Std": 0.0004
+        }
+    },
+    "Pathanamthitta": {
+        "XGBoost": {
+            "MAE": 13.02,
+            "RMSE": 16.39,
+            "R2": 0.8816,
+            "MAPE": 4.38,
+            "Train_R2": 0.9007,
+            "Overfit_Gap": 0.0191
+        },
+        "LightGBM": {
+            "MAE": 13.03,
+            "RMSE": 16.4,
+            "R2": 0.8815,
+            "MAPE": 4.38,
+            "Train_R2": 0.8997,
+            "Overfit_Gap": 0.0182
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8714,
+            "Gap": 0.0366,
+            "Std": 0.0027
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8706,
+            "Gap": 0.0364,
+            "Std": 0.0031
+        }
+    },
+    "Alappuzha": {
+        "XGBoost": {
+            "MAE": 18.49,
+            "RMSE": 23.29,
+            "R2": 0.8753,
+            "MAPE": 4.41,
+            "Train_R2": 0.9,
+            "Overfit_Gap": 0.0247
+        },
+        "LightGBM": {
+            "MAE": 18.5,
+            "RMSE": 23.32,
+            "R2": 0.875,
+            "MAPE": 4.41,
+            "Train_R2": 0.8992,
+            "Overfit_Gap": 0.0243
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8683,
+            "Gap": 0.0388,
+            "Std": 0.0006
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8678,
+            "Gap": 0.0383,
+            "Std": 0.0004
+        }
+    },
+    "Kottayam": {
+        "XGBoost": {
+            "MAE": 23.96,
+            "RMSE": 30.14,
+            "R2": 0.8485,
+            "MAPE": 4.99,
+            "Train_R2": 0.88,
+            "Overfit_Gap": 0.0315
+        },
+        "LightGBM": {
+            "MAE": 23.99,
+            "RMSE": 30.2,
+            "R2": 0.8479,
+            "MAPE": 4.99,
+            "Train_R2": 0.8789,
+            "Overfit_Gap": 0.031
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8474,
+            "Gap": 0.0402,
+            "Std": 0.0059
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8469,
+            "Gap": 0.0395,
+            "Std": 0.0058
+        }
+    },
+    "Idukki": {
+        "XGBoost": {
+            "MAE": 13.03,
+            "RMSE": 16.42,
+            "R2": 0.8331,
+            "MAPE": 5.46,
+            "Train_R2": 0.8628,
+            "Overfit_Gap": 0.0297
+        },
+        "LightGBM": {
+            "MAE": 13.06,
+            "RMSE": 16.45,
+            "R2": 0.8326,
+            "MAPE": 5.47,
+            "Train_R2": 0.8613,
+            "Overfit_Gap": 0.0287
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8254,
+            "Gap": 0.0461,
+            "Std": 0.0007
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8244,
+            "Gap": 0.0454,
+            "Std": 0.0001
+        }
+    },
+    "Ernakulam": {
+        "XGBoost": {
+            "MAE": 67.64,
+            "RMSE": 84.9,
+            "R2": 0.7465,
+            "MAPE": 7.16,
+            "Train_R2": 0.7834,
+            "Overfit_Gap": 0.0368
+        },
+        "LightGBM": {
+            "MAE": 67.76,
+            "RMSE": 85.08,
+            "R2": 0.7455,
+            "MAPE": 7.17,
+            "Train_R2": 0.781,
+            "Overfit_Gap": 0.0355
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.7325,
+            "Gap": 0.064,
+            "Std": 0.0014
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.7315,
+            "Gap": 0.062,
+            "Std": 0.0017
+        }
+    },
+    "Thrissur": {
+        "XGBoost": {
+            "MAE": 43.04,
+            "RMSE": 54.13,
+            "R2": 0.8228,
+            "MAPE": 5.53,
+            "Train_R2": 0.8572,
+            "Overfit_Gap": 0.0343
+        },
+        "LightGBM": {
+            "MAE": 43.12,
+            "RMSE": 54.19,
+            "R2": 0.8225,
+            "MAPE": 5.53,
+            "Train_R2": 0.8559,
+            "Overfit_Gap": 0.0335
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8212,
+            "Gap": 0.0448,
+            "Std": 0.006
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8204,
+            "Gap": 0.0444,
+            "Std": 0.0058
+        }
+    },
+    "Palakkad": {
+        "XGBoost": {
+            "MAE": 32.94,
+            "RMSE": 41.43,
+            "R2": 0.8486,
+            "MAPE": 4.99,
+            "Train_R2": 0.88,
+            "Overfit_Gap": 0.0314
+        },
+        "LightGBM": {
+            "MAE": 33.02,
+            "RMSE": 41.54,
+            "R2": 0.8478,
+            "MAPE": 5.0,
+            "Train_R2": 0.8788,
+            "Overfit_Gap": 0.031
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8474,
+            "Gap": 0.0403,
+            "Std": 0.006
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8468,
+            "Gap": 0.0396,
+            "Std": 0.0057
+        }
+    },
+    "Malappuram": {
+        "XGBoost": {
+            "MAE": 34.68,
+            "RMSE": 43.75,
+            "R2": 0.8562,
+            "MAPE": 4.87,
+            "Train_R2": 0.878,
+            "Overfit_Gap": 0.0218
+        },
+        "LightGBM": {
+            "MAE": 34.72,
+            "RMSE": 43.82,
+            "R2": 0.8557,
+            "MAPE": 4.87,
+            "Train_R2": 0.8768,
+            "Overfit_Gap": 0.0211
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8428,
+            "Gap": 0.044,
+            "Std": 0.0046
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8423,
+            "Gap": 0.0426,
+            "Std": 0.0049
+        }
+    },
+    "Kozhikode": {
+        "XGBoost": {
+            "MAE": 43.05,
+            "RMSE": 54.1,
+            "R2": 0.7983,
+            "MAPE": 6.04,
+            "Train_R2": 0.8301,
+            "Overfit_Gap": 0.0318
+        },
+        "LightGBM": {
+            "MAE": 43.11,
+            "RMSE": 54.15,
+            "R2": 0.7979,
+            "MAPE": 6.04,
+            "Train_R2": 0.8287,
+            "Overfit_Gap": 0.0308
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.7867,
+            "Gap": 0.0547,
+            "Std": 0.0001
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.7861,
+            "Gap": 0.0529,
+            "Std": 0.0006
+        }
+    },
+    "Wayanad": {
+        "XGBoost": {
+            "MAE": 9.8,
+            "RMSE": 12.33,
+            "R2": 0.837,
+            "MAPE": 5.47,
+            "Train_R2": 0.8624,
+            "Overfit_Gap": 0.0254
+        },
+        "LightGBM": {
+            "MAE": 9.82,
+            "RMSE": 12.35,
+            "R2": 0.8365,
+            "MAPE": 5.47,
+            "Train_R2": 0.861,
+            "Overfit_Gap": 0.0245
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8288,
+            "Gap": 0.0417,
+            "Std": 0.0003
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8281,
+            "Gap": 0.0404,
+            "Std": 0.0001
+        }
+    },
+    "Kannur": {
+        "XGBoost": {
+            "MAE": 26.31,
+            "RMSE": 33.16,
+            "R2": 0.8505,
+            "MAPE": 4.91,
+            "Train_R2": 0.8791,
+            "Overfit_Gap": 0.0286
+        },
+        "LightGBM": {
+            "MAE": 26.29,
+            "RMSE": 33.15,
+            "R2": 0.8505,
+            "MAPE": 4.91,
+            "Train_R2": 0.8778,
+            "Overfit_Gap": 0.0273
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8431,
+            "Gap": 0.044,
+            "Std": 0.0001
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8425,
+            "Gap": 0.0432,
+            "Std": 0.0004
+        }
+    },
+    "Kasaragod": {
+        "XGBoost": {
+            "MAE": 15.85,
+            "RMSE": 19.96,
+            "R2": 0.8753,
+            "MAPE": 4.41,
+            "Train_R2": 0.9,
+            "Overfit_Gap": 0.0247
+        },
+        "LightGBM": {
+            "MAE": 15.86,
+            "RMSE": 19.99,
+            "R2": 0.875,
+            "MAPE": 4.41,
+            "Train_R2": 0.8992,
+            "Overfit_Gap": 0.0242
+        },
+        "CV_XGBoost": {
+            "Avg_Test_R2": 0.8683,
+            "Gap": 0.0388,
+            "Std": 0.0006
+        },
+        "CV_LightGBM": {
+            "Avg_Test_R2": 0.8679,
+            "Gap": 0.0382,
+            "Std": 0.0003
+        }
+    }
+}
